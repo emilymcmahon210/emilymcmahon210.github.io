@@ -19,15 +19,18 @@ This portfolio highlights selected projects that demonstrate how I use **analyti
 
 ---
 
+
 ## Areas of Focus
 
 ### STRATEGY & BUSINESS
 
-Business Strategy • Business Analysis • Process Improvement • Financial Analysis • Operational Performance • Decision Support
+Business Strategy • Business Transformation • Operating Model Design • Business Analysis • Process Improvement • Financial Analysis • Organizational Performance • Decision Support
 
 ### ANALYTICS & TECHNOLOGY
 
-Data Analysis • Predictive Modeling • Business Intelligence • Data Visualization • Machine Learning • Forecasting
+Data Analysis • Econometrics • Statistical Modeling • Predictive Modeling • Business Intelligence • Data Visualization • Machine Learning • Forecasting
+
+---
 
 ---
 
@@ -44,7 +47,34 @@ Data Analysis • Predictive Modeling • Business Intelligence • Data Visuali
 
 ---
 
+
 ## Selected Strategy & Analytics Projects
+
+### Okta Operating Model Transformation
+
+**Business Transformation · Operating Model Design · Strategy**
+
+Developed an independent consulting case examining how Okta can preserve operating leverage while scaling a more global, specialized, and partner-enabled organization. Designed a target operating model, transformation priorities, performance metrics, and a phased implementation roadmap.
+
+<a href="https://github.com/emilymcmahon210/operating-model-transformation">
+  <img src="https://img.shields.io/badge/VIEW_CASE_STUDY-000000?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+---
+
+### From Adversity to Adulthood
+
+**Econometrics · Statistical Modeling · Socioeconomic Research**
+
+Conducted an independent econometric investigation examining the relationship between childhood economic disadvantage and adult socioeconomic attainment. Integrated data covering 3,133 U.S. counties and county equivalents, developed 20 econometric models, and produced 28 analytical visualizations using Python.
+
+Applied nonlinear regression, geographic fixed effects, statistical diagnostics, and robustness testing to evaluate relationships across educational attainment, household income, violent crime, and drug overdose mortality.
+
+<a href="https://github.com/emilymcmahon210/childhood-poverty-socioeconomic-outcomes">
+  <img src="https://img.shields.io/badge/VIEW_RESEARCH-000000?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+---
 
 ### AI-Powered Customer Support
 
@@ -82,17 +112,27 @@ A collection of applied analytics projects focused on evaluating business proble
 
 ---
 
+
 ## Experience & Perspective
 
-My professional background includes work across **military healthcare operations, financial and resource management, and real estate consulting**, providing experience working with complex organizations, diverse stakeholders, and data-driven business decisions.
 
-My current focus is at the intersection of **strategy, business transformation, analytics, and technology.**
+My career has taken me through several different industries, roles, and parts of the world, each shaping the way I approach problems and work with others.
+
+I've always been curious about why things work the way they do, where they fall short, and how they could be done better. That curiosity is ultimately what drew me to strategy, business transformation, and analytics.
+
+I enjoy taking on complex problems, asking questions, challenging assumptions, and figuring out how to turn ideas into something practical. What I find most rewarding is doing work that serves a greater purpose and leaves things better than I found them.
 
 ---
 
 <div align="center">
 
 ## Connect
+
+
+<a href="https://emilymcmahon210.github.io/">
+  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white">
+</a>
+
 
 <a href="https://www.linkedin.com/in/emily-mcmahon1/">
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white">
