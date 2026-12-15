@@ -10,11 +10,11 @@
   --muted: #60646C;
 
   /* PRIMARY COLORS */
-  --primary: #354D75;
+  --primary: #03045e;
   --primary-dark: #293C59;
 
   /* ACCENTS */
-  --accent: #354D75;
+  --accent: #03045e;
 
   /* LINES + BORDERS */
   --border: #D5D9DE;
@@ -87,7 +87,7 @@ a {
   top: 0;
   z-index: 1000;
 
-  background: var(--nav-background);
+  background: var(--background-soft);
   backdrop-filter: blur(10px);
 
   border-bottom: 1px solid var(--border);
@@ -254,23 +254,17 @@ a {
 
 /* HERO PHOTO */
 
-.hero-photo {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
 .hero-photo img {
-  width: 100%;
-  max-width: 330px;
-  height: 390px;
+  width: 330px;
+  height: 330px;
+  max-width: 100%;
 
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
 
-  border-radius: 6px;
+  border-radius: 50%;
 
-  border: 1px solid var(--border);
+  border: 3px solid var(--white);
 
   box-shadow: 0 8px 24px var(--photo-shadow);
 }
