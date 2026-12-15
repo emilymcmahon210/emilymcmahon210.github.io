@@ -1,27 +1,36 @@
+
 :root {
   /* BACKGROUNDS */
-  --background: #F5F5F4;
-  --background-soft: #E8E9E8;
-  --card: #FAFAFA;
+  --background: #F8F9FA;
+  --background-soft: #ECEEF1;
+  --card: #FFFFFF;
 
   /* TEXT */
-  --text: #1C1C1C;
-  --muted: #666666;
+  --text: #22252C;
+  --muted: #60646C;
 
-  /* BUTTONS + DARK DETAILS */
-  --green: #333333;
-  --green-dark: #1C1C1C;
+  /* PRIMARY COLORS */
+  --primary: #454B62;
+  --primary-dark: #22252C;
 
-  /* SMALL ACCENTS */
-  --accent: #A79A94;
+  /* ACCENTS */
+  --accent: #526B94;
 
   /* LINES + BORDERS */
-  --border: #D2D3D2;
+  --border: #D5D9DE;
 
+  /* ADDITIONAL COLORS */
+  --white: #FFFFFF;
+  --timeline-line: #A7AFBA;
+  --nav-background: rgba(248, 249, 250, 0.96);
+  --photo-shadow: rgba(0, 0, 0, 0.10);
+
+  /* TYPOGRAPHY */
   --serif: "Playfair Display", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
   --mono: "DM Mono", monospace;
 }
+
 
 /* RESET */
 
@@ -78,7 +87,7 @@ a {
   top: 0;
   z-index: 1000;
 
-  background: rgba(245, 245, 244, 0.96);
+  background: var(--nav-background);
   backdrop-filter: blur(10px);
 
   border-bottom: 1px solid var(--border);
@@ -99,7 +108,7 @@ a {
   font-family: var(--mono);
   font-size: 13px;
   letter-spacing: 2px;
-  color: var(--green-dark);
+  color: var(--primary-dark);
 }
 
 .nav-links {
@@ -110,12 +119,12 @@ a {
 .nav-links a {
   font-size: 14px;
   font-weight: 500;
-  color: #58665f;
+  color: var(--muted);
   transition: 0.2s ease;
 }
 
 .nav-links a:hover {
-  color: var(--green-dark);
+  color: var(--primary-dark);
 }
 
 
@@ -139,7 +148,7 @@ a {
   font-family: var(--mono);
   font-size: 13px;
   letter-spacing: 2px;
-  color: var(--green-dark);
+  color: var(--primary-dark);
 
   display: flex;
   align-items: center;
@@ -177,7 +186,7 @@ a {
 }
 
 .hero-description strong {
-  color: var(--green);
+  color: var(--primary);
 }
 
 .hero-buttons {
@@ -205,26 +214,24 @@ a {
 }
 
 .primary {
-  background: var(--green);
-  color: #fff;
-  border: 1px solid var(--green);
+  background: var(--primary);
+  color: var(--white);
+  border: 1px solid var(--primary);
 }
 
 .primary:hover {
-  background: var(--green-dark);
+  background: var(--primary-dark);
 }
 
 .secondary {
-  background: #f8f9f6;
+  background: var(--card);
   border: 1px solid var(--border);
 }
 
 .secondary:hover {
-  border-color: var(--green);
+  border-color: var(--primary);
 }
 
-
-/* HERO PHOTO */
 
 /* HERO PHOTO */
 
@@ -245,9 +252,9 @@ a {
 
   border-radius: 50%;
 
-  border: 3px solid #ffffff;
+  border: 3px solid var(--white);
 
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+  box-shadow: 0 8px 24px var(--photo-shadow);
 }
 
 
@@ -286,7 +293,7 @@ a {
   position: relative;
 
   display: grid;
-grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 24px;
 
   padding-top: 45px;
@@ -301,7 +308,7 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
   left: 0;
   right: 0;
 
-  border-top: 2px dashed #a7b0aa;
+  border-top: 2px dashed var(--timeline-line);
 }
 
 .timeline-item {
@@ -312,7 +319,7 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
   width: 28px;
   height: 28px;
 
-  border: 3px solid var(--green);
+  border: 3px solid var(--primary);
 
   background: var(--background);
 
@@ -372,18 +379,18 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
 .about-copy p {
   font-size: 16px;
   line-height: 1.9;
-  color: #37423d;
+  color: var(--primary);
 }
 
 .about-copy em {
-  color: var(--green);
+  color: var(--primary-dark);
 }
 
 
 /* PROJECTS */
 
 .project-card {
-  background: rgba(255, 255, 255, 0.55);
+  background: var(--card);
 
   border: 1px solid var(--border);
 
@@ -438,7 +445,7 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
 .project-columns h4 {
   font-family: var(--mono);
 
-  color: var(--green);
+  color: var(--primary);
 
   font-size: 12px;
 
@@ -473,9 +480,9 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
 
   letter-spacing: 1px;
 
-  color: #53635b;
+  color: var(--primary);
 
-  border-bottom: 1px solid #bdc5bf;
+  border-bottom: 1px solid var(--border);
 
   padding-bottom: 15px;
 }
@@ -489,9 +496,9 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 
 .skill-tags span {
-  background: #f8f9f7;
+  background: var(--card);
 
-  border: 1px solid #d2d8d3;
+  border: 1px solid var(--border);
 
   border-radius: 5px;
 
@@ -506,7 +513,7 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
 /* CONTACT */
 
 .contact {
-  background: #f4f5f2;
+  background: var(--background-soft);
 
   padding: 130px 0;
 }
@@ -609,5 +616,3 @@ grid-template-columns: repeat(6, minmax(0, 1fr));
   }
 
 }
-
-
