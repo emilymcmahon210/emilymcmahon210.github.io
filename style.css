@@ -255,8 +255,8 @@ a {
 /* HERO PHOTO */
 
 .hero-photo img {
-  width: 330px;
-  height: 330px;
+  width: 450px;
+  height: 450px;
   max-width: 100%;
 
   object-fit: cover;
